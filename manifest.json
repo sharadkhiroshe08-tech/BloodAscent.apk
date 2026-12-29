@@ -1,0 +1,20 @@
+{
+ "id": "./",
+ "name": "BLOOD ASCENT",
+ "short_name": "Blood Ascent",
+ "description": "3D arcade fighting with eight fighters, five arenas, an arcade ladder and local training.",
+ "lang": "en",
+ "categories": ["games", "entertainment"],
+ "scope": "./",
+ "start_url": "./index.html",
+ "display_override": ["fullscreen", "standalone"],
+ "display": "standalone",
+ "orientation": "landscape",
+ "theme_color": "#160c12",
+ "background_color": "#080b10",
+ "icons": [
+  {"src": "./icon-192.png", "type":"image/png", "sizes":"192x192", "purpose":"any"},
+  {"src": "./icon-512.png", "type":"image/png", "sizes":"512x512", "purpose":"any"},
+  {"src": "./maskable-512.png", "type":"image/png", "sizes":"512x512", "purpose":"maskable"}
+ ]
+}
